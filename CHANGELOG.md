@@ -3,6 +3,22 @@
 What changed in each release. Versions follow [semantic versioning](https://semver.org); until 1.0, a minor version
 can change how things work.
 
+## 0.5.0 (2026-12-05)
+
+Shotmaxxing is now a paid app: one payment, yours to keep, after a 14-day trial.
+
+- **A 14-day trial:** everything works for 14 days without a key, except exporting, and the editor's preview carries
+  a watermark. Each time the app opens during the trial, it says how many days are left, with **Buy a license** and
+  **Continue trial**. When the trial ends, the app asks for a key before it opens.
+- **License keys:** buy at [shotmaxxing.app/buy](https://shotmaxxing.app/buy) and Dodo Payments emails a key. Paste it
+  in the sheet that opens on Export, or in **Settings › License**. One key works on up to 3 computers; **Remove from
+  this computer** frees a place for another one. The key is checked online now and then; offline, it keeps working
+  for 30 days.
+- **Agents and the CLI:** exporting from the command line or over MCP needs a license too.
+- **Where to get it:** builds, the changelog and issues are now in
+  [subh05sus/shotmaxxing-releases](https://github.com/subh05sus/shotmaxxing-releases). Updates from 0.4.0 arrive as
+  before.
+
 ## 0.4.0 (2026-11-30)
 
 A smart spotlight, more and smarter zooms, trimming and cropping, and smooth playback on Windows.
