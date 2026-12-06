@@ -1,15 +1,14 @@
 # Changelog
 
-What changed in each release. Versions follow [semantic versioning](https://semver.org); until 1.0, a minor version
-can change how things work.
+What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
-## 0.6.0 (2026-12-06)
+## 1.0.0 (2026-12-06)
 
-A tidy Shotmaxxing folder, much freer trimming, and agent takes that look like a person did them.
+Shotmaxxing 1.0: a tidy Shotmaxxing folder, much freer trimming, and agent takes that look like a person did them.
 
 - **A tidy folder:** projects now live in **Movies/Shotmaxxing/Projects** and finished videos and pictures in
   **Exports/Screen recordings** and **Exports/Screenshots**, for recordings made in the app, from the command line and
-  by agents. The first time 0.6.0 opens, it moves the projects and exports already in Movies/Shotmaxxing into place;
+  by agents. The first time 1.0.0 opens, it moves the projects and exports already in Movies/Shotmaxxing into place;
   a name that's taken gets a number, and nothing is replaced. A folder you chose in Settings stays as it is and gets
   an Exports folder of its own.
 - **Cut before or after the playhead:** new buttons beside Split cut everything in the part before the playhead (Q)
