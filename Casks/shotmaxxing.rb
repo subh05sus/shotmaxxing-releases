@@ -7,14 +7,14 @@
 cask "shotmaxxing" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "529203d40aa4f3c049eabd7500d507eb7500af318e0e1e985afaa3ef0452e95e",
-         intel: "94f53dd81fc520132f0b25416bb20869b65044e10194601b54a8da3c043e2a5b"
+  version "1.0.0"
+  sha256 arm:   "8ffd32f768adec5325934ef662a4445fe1938f0ae3a1831ba46a1b202c0eeff5",
+         intel: "3a57d3cc6beecd3ac830482754dc5865a5e4fbd0b32371f95338bf08d9ababfb"
 
   url "https://github.com/subh05sus/shotmaxxing-releases/releases/download/v#{version}/Shotmaxxing_#{version}_#{arch}.dmg"
   name "Shotmaxxing"
   desc "Screen recorder and studio editor for demos, drivable by AI agents"
-  homepage "https://shotmaxxing.app"
+  homepage "https://shotmaxxing.app/"
 
   # macOS 14 Sonoma or later.
   depends_on macos: :sonoma
