@@ -3,6 +3,29 @@
 What changed in each release. Versions follow [semantic versioning](https://semver.org); until 1.0, a minor version
 can change how things work.
 
+## 0.6.0 (2026-12-06)
+
+A tidy Shotmaxxing folder, much freer trimming, and agent takes that look like a person did them.
+
+- **A tidy folder:** projects now live in **Movies/Shotmaxxing/Projects** and finished videos and pictures in
+  **Exports/Screen recordings** and **Exports/Screenshots**, for recordings made in the app, from the command line and
+  by agents. The first time 0.6.0 opens, it moves the projects and exports already in Movies/Shotmaxxing into place;
+  a name that's taken gets a number, and nothing is replaced. A folder you chose in Settings stays as it is and gets
+  an Exports folder of its own.
+- **Cut before or after the playhead:** new buttons beside Split cut everything in the part before the playhead (Q)
+  or after it (W). Split stays on S.
+- **Zoom the timeline:** ⌘-scroll or pinch over it, use the buttons in its corner, or press = and -; \ fits the whole
+  recording again. Zoomed in, it scrolls sideways and keeps up with the playhead while playing.
+- **Trim to the frame:** trim handles are wider and always showing, show the time to the hundredth as you drag, and
+  snap to the playhead, clicks and other cuts. Hold ⌥ to drag freely.
+- **Delete any stretch:** drag across the Clip lane, or mark it with I and O, then press Delete. Every cut shows as a
+  dashed gap with its length: click it to bring that part back. The bar under the preview shows the finished length.
+- **New look for new recordings:** the Ocean wallpaper and a bigger cursor (2.2×). Projects you already have keep
+  their own.
+- **Agent takes look human:** a long move stops just short and finishes with a small correction, clicks land a few
+  points off a button's exact centre, no two pauses or keystrokes are timed alike, typing pauses now and then before a
+  word, and long scrolls speed up and slow down.
+
 ## 0.5.0 (2026-12-05)
 
 Shotmaxxing is now a paid app: one payment, yours to keep, after a 14-day trial.
