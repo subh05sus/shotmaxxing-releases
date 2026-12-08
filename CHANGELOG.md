@@ -2,6 +2,20 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.1.0 (2026-12-08)
+
+Shotmaxxing is free for good: without a license, exports come out at 480p with a Shotmaxxing badge and end screen.
+
+- **Free exports:** without a key, every export works, at up to 480p and 30 fps, from the app, the command line and
+  agents. The trial no longer locks exporting, and the app no longer closes itself off when the 14 days are up. A
+  license lifts the size limit and the marks.
+- **A badge that moves:** in place of the diagonal "trial" watermark, free exports carry the logo and "Shotmaxxing" in a
+  corner, fading over to the next corner every 5 seconds. The preview shows it too.
+- **"Shot with Shotmaxxing" end screen:** 3 seconds after the recording, with the landing page's lime horizon of dots,
+  the logo and the site. Music plays on under it and fades out. It's a clip at the end of the timeline: click it to
+  see it, and with a license select it and press Delete (or its ×) to take it off, or put it back later. Exports
+  from the command line and agents show a still version.
+
 ## 1.0.0 (2026-12-06)
 
 Shotmaxxing 1.0: a tidy Shotmaxxing folder, much freer trimming, and agent takes that look like a person did them.
