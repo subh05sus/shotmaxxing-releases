@@ -2,6 +2,15 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.1.2 (2026-12-08)
+
+- **The end screen on the timeline:** the playhead runs on into the end screen as one line, ruler and all, and
+  dragging along the ruler scrubs through it.
+- **A stronger logo on the end screen:** solid white on a dark disc, a little larger, so the dots behind it no longer
+  show through.
+- **A larger badge** on free exports and in the preview.
+- **Restoring a cut** shows the same undo arrow as Undo.
+
 ## 1.1.1 (2026-12-08)
 
 - **Clearer free exports:** without a license, the export sheet starts on a "Free export" choice at 480p and 30 fps.
