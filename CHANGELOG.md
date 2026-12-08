@@ -2,6 +2,39 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.2.0 (2026-12-08)
+
+Shotmaxxing 1.2: an editor that feels like a Mac app, a much more capable timeline, and Edit by prompt.
+
+- **Feels like a Mac app:** trackpad taps and soft ticks when things snap, a pop when an export is done, J/K/L
+  shuttle with frame steps, a timecode preview under the pointer, a sideways swipe that scrubs with momentum, a pinch
+  that zooms round the playhead, edges that stretch and spring back, and a force click to jump. A Mac menu bar for
+  the editor, undo that names the edit, a full-screen preview, and windows that reopen where they were.
+- **After an export:** share it (AirDrop, Messages, Mail), drag it out into Finder or Slack, watch its progress on the
+  Dock icon, and get a notification when you're elsewhere. Finder shows each project as one file with a picture of
+  the video, Space previews it and Spotlight finds it.
+- **The timeline ripples:** a cut closes up and a marker on the seam brings the part back. Freeze frames, parts that
+  play backwards, speed per part, picking several things at once, and idle parts (long typing, pages loading) sped
+  up 2× to 8×, never over your voice.
+- **Chapters:** press M to mark one, name it on the ruler, copy them for a YouTube description; exported MP4s carry
+  them too.
+- **Zooms by hand:** a framing box on the preview, its own motion (fast, soft, slow or a cut), following the cursor
+  per zoom, a spotlight and points the camera travels to.
+- **Blur private text:** email addresses, phone numbers, keys and card numbers found on screen and blurred, following
+  them as they move. Two more click styles: Rings and Pulse.
+- **Even loudness:** every export is measured as YouTube does and set to -14 LUFS, and music dips under speech.
+- **Transcript:** everything you said as text. Select words and press Delete to cut them from the video, and remove
+  every "um" and "uh" in one click. Captions leave the hesitations out.
+- **Camera bubble:** changes over time glide it to another corner, another size or out of sight, and Blur
+  background keeps you sharp and blurs the room behind you (on the Mac).
+- **Export:** vertical and square videos follow the action across a wide recording, several destinations go out at
+  once, and a GIF lands on the clipboard ready to paste (Copy as a GIF in the command palette).
+- **Brand:** a title card before the recording and one after it, in your colours with your logo. Save the look as
+  your brand and other projects start with it.
+- **Edit by prompt:** say what to change and Claude Code makes it on a copy of the project. You read what changes
+  before applying it, and undo takes it back.
+- **Fixed:** exports from the release build lost their sound when it was longer than four seconds.
+
 ## 1.1.2 (2026-12-08)
 
 - **The end screen on the timeline:** the playhead runs on into the end screen as one line, ruler and all, and
