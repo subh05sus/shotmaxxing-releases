@@ -2,6 +2,14 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.1.1 (2026-12-08)
+
+- **Clearer free exports:** without a license, the export sheet starts on a "Free export" choice at 480p and 30 fps.
+  The full-size video choices show a lock and can't be picked, instead of quietly exporting at 480p. GIFs and still
+  images stay open, at up to 480p.
+- **A photo behind new recordings:** new projects start on the Coastline photo, lightly blurred, in place of the
+  blue gradient. Saved projects keep their background, and every gradient is still in the picker.
+
 ## 1.1.0 (2026-12-08)
 
 Shotmaxxing is free for good: without a license, exports come out at 480p with a Shotmaxxing badge and end screen.
