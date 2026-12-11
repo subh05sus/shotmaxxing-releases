@@ -2,6 +2,18 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.3.0 (2026-12-12)
+
+- **Frames:** put a dark MacBook, a desktop monitor or a browser window around a recording or a screenshot, at the
+  top of the Background tool. The frame takes the recording's own shape, so nothing is cropped, and it moves with
+  every zoom as one piece with the recording.
+- **Your page in a clean browser:** around a recorded browser window, the Browser frame shows just the page, with the
+  site in its address bar. You can type any address you like.
+- **Picked for you:** whole screens start in a MacBook (a monitor when they're extra wide, or on Windows) and browser
+  windows in a browser. Turn it off with Pick a frame automatically in Settings.
+- **The MacBook's notch** can be turned off, and starts off around a window so it never covers the toolbar.
+- **For agents:** `style_project` sets the frame, the notch and the address.
+
 ## 1.2.0 (2026-12-08)
 
 Shotmaxxing 1.2: an editor that feels like a Mac app, a much more capable timeline, and Edit by prompt.
