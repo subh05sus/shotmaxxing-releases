@@ -13,7 +13,7 @@ you in the release notes if you'd like.
 
 Shotmaxxing records screens and lets local AI agents drive recordings, so these areas get the closest attention:
 
-- **The local control API.** It listens only on a Unix socket that only the current user can open (macOS) or on a
+- **The local control API.** It listens only on a Unix socket that only the current user can open (macOS and Linux) or on a
   named pipe whose access list admits only the current user, from this computer (Windows). The app learns which
   process connected from the system, not from anything the caller says. Anything that reaches it from another user,
   another machine or a web page is a vulnerability.

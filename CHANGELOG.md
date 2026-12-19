@@ -2,6 +2,18 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.4.0 (2026-12-19)
+
+Shotmaxxing runs on Linux. One version now covers macOS, Windows and Linux.
+
+- **Linux, on X11 and Wayland:** record a screen, a window or an area with the computer's sound, a microphone and a
+  camera, then edit and export as on the other two. It comes as a .deb, an .rpm and an AppImage, for 64-bit Intel,
+  AMD and Arm.
+- **Agents film on Linux too:** Claude Code, Codex, Cursor and the others press buttons, fill in fields and type in
+  your app, with the same take card, the same plan to approve and the same Esc three times to stop.
+- **One install line for Mac and Linux:** `curl -fsSL https://shotmaxxing.app/install | bash` picks the right package.
+- **Frames on Windows:** the MacBook, monitor and browser frames from 1.3 are in the Windows build now.
+
 ## 1.3.0 (2026-12-12)
 
 - **Frames:** put a dark MacBook, a desktop monitor or a browser window around a recording or a screenshot, at the

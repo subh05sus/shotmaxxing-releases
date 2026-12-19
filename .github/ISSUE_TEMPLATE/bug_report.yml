@@ -32,6 +32,8 @@ body:
         - macOS 26 Tahoe or later
         - Windows 10
         - Windows 11
+        - Linux on X11 (say which distribution below)
+        - Linux on Wayland (say which distribution below)
     validations:
       required: true
   - type: input

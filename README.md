@@ -27,6 +27,12 @@ curl -fsSL https://shotmaxxing.app/install | bash
 irm https://shotmaxxing.app/install.ps1 | iex
 ```
 
+**Linux** (Ubuntu 22.04, Debian 12, Fedora 40 or later), in a terminal:
+
+```sh
+curl -fsSL https://shotmaxxing.app/install | bash
+```
+
 **Homebrew:**
 
 ```sh
@@ -38,7 +44,8 @@ Or download an installer from [Releases](https://github.com/subh05sus/shotmaxxin
 
 ## Pricing
 
-Shotmaxxing is a one-time purchase with a 14-day free trial. The trial has everything except exporting. Buy a key at
+Shotmaxxing is free to use, with exports at 480p that carry a Shotmaxxing badge and end screen. A one-time purchase
+lifts all three. Buy a key at
 [shotmaxxing.app/buy](https://shotmaxxing.app/buy), then enter it in **Settings → License**. One key covers 3 of your
 computers.
 
