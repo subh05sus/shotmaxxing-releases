@@ -2,6 +2,21 @@
 
 What changed in each release. Versions follow [semantic versioning](https://semver.org).
 
+## 1.5.0 (2026-12-22)
+
+Vertical videos you can see before you export them.
+
+- **Fill and follow:** in the Background tool, the recording fills a 9:16 or square canvas and the view follows your
+  cursor and zooms across it, right in the preview. The export sheet's **Preview it on the canvas** turns it on.
+- **Zooms that fit a vertical frame:** an automatic zoom goes in only as far as what it frames still fits, and it reaches
+  controls at the very edge of the recording, which used to be cut off. In projects made before this version, press
+  **Redo auto zoom** once.
+- **Redo auto zoom keeps your changes:** a zoom dragged or resized on the timeline is yours now, and stays. New zooms no
+  longer land on top of ones you changed.
+- **For agents and the command line:** `export_project` takes `follow` and `shotmaxxing export` takes `--follow 9:16`;
+  `style_project` takes `fill`. `plan_zooms` and `shotmaxxing zoom` no longer remove zooms made by hand, and a take
+  script's vertical and social presets fill the frame.
+
 ## 1.4.0 (2026-12-19)
 
 Shotmaxxing runs on Linux. One version now covers macOS, Windows and Linux.
