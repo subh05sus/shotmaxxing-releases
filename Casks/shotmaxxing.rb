@@ -7,9 +7,9 @@
 cask "shotmaxxing" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.4.0"
-  sha256 arm:   "cd5567781aee15939e50a605bf8398d5b7ba6daafd5a7ef5ee0c4a253b607164",
-         intel: "7a9d826a1afb4a9fd3855050a59724f32e192988fa251a28c066b11ebca83dd5"
+  version "1.5.0"
+  sha256 arm:   "8be3fb16b61fcd1e228db37a3fb3d9e47e72f7bcb2f76f15293551dc2b61bc91",
+         intel: "c463f0640f40b788465d89f5e2e9e848b937d7a04f52a72f11145b0d9a103757"
 
   url "https://github.com/subh05sus/shotmaxxing-releases/releases/download/v#{version}/Shotmaxxing_#{version}_#{arch}.dmg"
   name "Shotmaxxing"
